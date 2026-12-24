@@ -38,6 +38,38 @@ Rather than simply presenting charts, this project emphasizes **business storyte
 
 ---
 
+---
+
+## 🖥️ Dashboard Screenshots
+
+The following screenshots demonstrate the dashboard's dynamic airline selection and route-level filtering capabilities.
+
+### Air India
+
+![Air India Dashboard](uploads/Screenshot%202026-12-24%20225905.png)
+
+### Akasa Air
+
+![Akasa Air Dashboard](uploads/Screenshot%202026-12-24%20225919.png)
+
+### IndiGo
+
+![IndiGo Dashboard](uploads/Screenshot%202026-12-24%20225936.png)
+
+### SpiceJet
+
+![SpiceJet Dashboard](uploads/Screenshot%202026-12-24%20225953.png)
+
+### Star Air
+
+![Star Air Dashboard](uploads/Screenshot%202026-12-24%20230005.png)
+
+### Route and Destination Filtering – Star Air
+
+![Star Air Route Analysis](uploads/Screenshot%202026-12-24%20230025.png)
+
+---
+
 ## 🛠️ Technology Stack
 
 | Technology | Purpose |
@@ -260,37 +292,7 @@ These filters allow users to explore specific airline and route combinations.
 
 **Edit Interactions** and appropriate selection settings were configured to ensure visuals respond correctly without unwanted cross-filtering.
 
----
 
-## 🖥️ Dashboard Screenshots
-
-The following screenshots demonstrate the dashboard's dynamic airline selection and route-level filtering capabilities.
-
-### Air India
-
-![Air India Dashboard](uploads/Screenshot%202026-12-24%20225905.png)
-
-### Akasa Air
-
-![Akasa Air Dashboard](uploads/Screenshot%202026-12-24%20225919.png)
-
-### IndiGo
-
-![IndiGo Dashboard](uploads/Screenshot%202026-12-24%20225936.png)
-
-### SpiceJet
-
-![SpiceJet Dashboard](uploads/Screenshot%202026-12-24%20225953.png)
-
-### Star Air
-
-![Star Air Dashboard](uploads/Screenshot%202026-12-24%20230005.png)
-
-### Route and Destination Filtering – Star Air
-
-![Star Air Route Analysis](uploads/Screenshot%202026-12-24%20230025.png)
-
----
 
 ## 🔍 Key Business Insights
 
